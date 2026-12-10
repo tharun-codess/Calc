@@ -1,5 +1,5 @@
-# Ex.06 Design of a Standard Calculator
-## Date:
+[# Ex.06 Design of a Standard Calculator
+## Date:26/11/2026
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -30,3 +30,4 @@ Publish the website in Localhost.
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
+](https://github.com/tharun-codess/restweb.git)
