@@ -339,7 +339,8 @@ document.addEventListener("keydown", function(event) {
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-05 134557.png>)
+<img width="1457" height="731" alt="Screenshot 2026-12-10 221931" src="https://github.com/user-attachments/assets/b6c1aefb-2cb6-476a-ab40-ab5179db5c78" />
+
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
 ](https://github.com/tharun-codess/restweb.git)
